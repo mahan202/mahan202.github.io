@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>Slidonk: a friend challenges you</title>
+<style>[hidden]{display:none!important}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1f5eff;color:#17204d;font:17px/1.5 -apple-system,system-ui,sans-serif}main{background:#fff;border-radius:28px;padding:26px 22px;margin:18px;max-width:360px;text-align:center;box-shadow:0 8px 0 #123b9e}img{width:104px;height:104px;border-radius:24px}h1{font-size:26px;line-height:1.15;margin:14px 0 8px}p{margin:8px 0 16px}.b{display:block;width:100%;box-sizing:border-box;border:0;border-radius:18px;padding:16px;margin-top:12px;font-family:inherit;font-weight:800;font-size:19px;line-height:1.2;color:#17204d;background:#ffd21f;box-shadow:0 5px 0 #d99a00;text-decoration:none;cursor:pointer}.w{background:#e4f0ff;box-shadow:0 5px 0 #bcd2f5}.b:focus-visible{outline:4px solid #17204d;outline-offset:3px}small{color:#4b5685}</style></head><body>
+<main><img src="icon.png" alt=""><h1 id="t">A friend challenges you</h1><p id="d">Race their run down the mountain in Slidonk.</p>
+<a class="b" id="o" hidden>Open in Slidonk</a><button class="b w" id="c" hidden>Copy the challenge</button><p id="s" role="status"></p>
+<small>Slidonk is coming soon to the App Store and Google Play. Already have it and the button does nothing? Copy the challenge and paste it in the game under Race.</small></main>
+<script>
+// The challenge sits behind the # of the address, so it never reaches the web server.
+(function () { var m = /^#(S1\.[rd]\.[\w.-]{20,2300})$/.exec(location.hash), g = function (i) { return document.getElementById(i); }; if (!m) { g('d').textContent = 'This link is incomplete. Ask your friend to send it again.'; return; }
+  var p = m[1].split('.'); if (p[1] === 'r' && /^\d{4,5}$/.test(p[5])) g('d').textContent = '1,400 meters in ' + (p[5] / 100).toFixed(2) + ' s. Can you go faster?'; else if (p[1] === 'd' && /^\d{1,6}$/.test(p[5])) g('d').textContent = p[5] + ' m down the mountain. Can you go further?';
+  g('o').href = 'slidonk://c#' + m[1]; g('o').hidden = g('c').hidden = false;
+  g('c').onclick = function () { var ok = function () { g('s').textContent = 'Copied. Paste it in the game under Race.'; }, no = function () { g('s').textContent = 'Copying is blocked here. Copy the address of this page instead.'; }; navigator.clipboard ? navigator.clipboard.writeText(m[1]).then(ok, no) : no(); };
+})();
+</script></body></html>
