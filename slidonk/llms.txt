@@ -1,0 +1,32 @@
+# Slidonk
+
+> Slidonk is a free 3D sledding game for iPhone and Android in which a yeti rides an inflatable tube.
+
+- Developer: Mahan AL Qaisi
+- Release: Planned for early 2027 for iPhone and Android. Free, with ads.
+- Price: free with ads, one Remove Ads purchase for US$2.99
+- Rides work offline, no account
+
+## In the game
+
+- A slingshot launch that smashes a wall of snow, and one-thumb steering
+- A snow cannon that fires the yeti over the traffic at a target on the road
+- Three walruses that bounce him from belly to belly
+- Ten snowmen to bowl over
+- The donk bounce: swipe up as you land and he takes off again, up to three times in a row
+- Four worlds: Old Town, Harbor, Neon City, Glacier
+- 12 race tracks over 1,400 m against 5 rivals
+- Six race items: snowball, slippery fish, hot chili, bubble, blizzard, mega yeti
+- Weekly bosses: King Frost, Chef Blubber, Captain Brr, DJ Slush
+- Mini games: Yeti Smash, Coin Rush, Moon Flips, Donk Flight
+- A Donk Album with 34 different crashes to collect
+- A daily run with the same track for everyone
+- Challenges that send a run to a friend as a link
+
+## Pages
+
+- [Home](https://mahan202.github.io/slidonk/): the game, questions, support
+- [Play the demo](https://mahan202.github.io/slidonk/play/): free browser demo
+- [How to play](https://mahan202.github.io/slidonk/how-to-play/): tips with the numbers from the game
+- [Tracks](https://mahan202.github.io/slidonk/tracks/): medal times and worlds
+- [Press kit](https://mahan202.github.io/slidonk/press/): facts, pictures, video
